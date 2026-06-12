@@ -178,21 +178,3 @@ based on sleep-related biomarkers.
 Researcher | AI & Healthcare Analytics
 
 ---
-
-##  Citation
-
-If you use this work in your research, please cite:
-
-```bibtex
-@article{akhilesh2026sleep,
-  title={Uncertainty-Aware Multimodal Probabilistic Framework for Sleep Staging and Health Risk Profiling},
-  author={Cherukuvada, Srikanth and Debnath, Dipanwita and Kovuri, Nithin and Manubolu, Akhilesh},
-  year={2026}
-}
-```
-
----
-
-## ⭐ Star This Repository
-
-If you find this project useful, consider giving it a ⭐ on GitHub!
