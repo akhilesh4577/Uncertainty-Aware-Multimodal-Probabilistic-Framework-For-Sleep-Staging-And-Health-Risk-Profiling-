@@ -1,2 +1,2 @@
 # Uncertainty-Aware-Multimodal-Probabilistic-Framework-For-Sleep-Staging-And-Health-Risk-Profiling-
-An uncertainty-aware multimodal deep learning framework that combines EEG and respiratory signals for accurate sleep staging and interpretable health risk profiling.
+An advanced AI-powered healthcare framework that combines EEG brain signals and respiratory patterns to perform accurate sleep stage classification while simultaneously estimating sleep-related health risks with uncertainty awareness. Unlike conventional deterministic sleep analysis systems, this framework integrates Monte Carlo Dropout-based probabilistic inference and Gated Attention Fusion to provide reliable predictions along with confidence estimates, enabling safer clinical decision-making.
