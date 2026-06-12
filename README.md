@@ -120,7 +120,7 @@ based on sleep-related biomarkers.
 
 ---
 
-## 📊 Results
+##  Results
 
 | Metric | Score |
 |----------|---------|
