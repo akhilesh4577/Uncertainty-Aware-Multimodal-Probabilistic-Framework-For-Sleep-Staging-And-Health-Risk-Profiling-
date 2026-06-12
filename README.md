@@ -1,7 +1,6 @@
 # Uncertainty-Aware-Multimodal-Probabilistic-Framework-For-Sleep-Staging-And-Health-Risk-Profiling-
-# 🧠 Uncertainty-Aware Multimodal Framework for Sleep Staging & Health Risk Profiling
 
-## 📌 Overview
+##  Overview
 
 This project presents an **Uncertainty-Aware Multimodal Probabilistic Framework** for automated sleep staging and sleep-based health risk profiling. The framework combines **Electroencephalogram (EEG)** and **Respiratory Signals** in a shared probabilistic latent space to improve sleep stage classification while providing confidence-aware predictions.
 
@@ -9,20 +8,20 @@ Unlike conventional deterministic deep learning models, this framework incorpora
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
-- 🧠 EEG + Respiratory Signal Fusion
-- 📊 Automatic Sleep Stage Classification
-- 🎯 Gated Attention-Based Multimodal Learning
-- 🔍 Uncertainty Quantification using Monte Carlo Dropout
-- ❤️ Sleep-Based Dementia Risk Estimation
-- 🩺 Sleep-Based Stroke Risk Estimation
-- 📈 Confidence-Aware Clinical Decision Support
-- ⚡ End-to-End Deep Learning Pipeline
+-  EEG + Respiratory Signal Fusion
+-  Automatic Sleep Stage Classification
+-  Gated Attention-Based Multimodal Learning
+-  Uncertainty Quantification using Monte Carlo Dropout
+-  Sleep-Based Dementia Risk Estimation
+-  Sleep-Based Stroke Risk Estimation
+-  Confidence-Aware Clinical Decision Support
+-  End-to-End Deep Learning Pipeline
 
 ---
 
-## 🏗️ Proposed Architecture
+##  Proposed Architecture
 
 ```
 Raw PSG Data
@@ -55,7 +54,7 @@ Prediction + Uncertainty Score
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 ### Sleep-EDF Expanded Dataset
 
@@ -76,7 +75,7 @@ https://physionet.org/content/sleep-edfx/
 
 ---
 
-## 🔬 Methodology
+##  Methodology
 
 ### 1. Signal Preprocessing
 
@@ -141,7 +140,7 @@ based on sleep-related biomarkers.
 
 ---
 
-## 💡 Novel Contributions
+##  Novel Contributions
 
 - Novel EEG–Respiration Gated Attention Fusion
 - Uncertainty-Aware Sleep Staging Framework
@@ -151,7 +150,7 @@ based on sleep-related biomarkers.
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 - Python
 - PyTorch
@@ -163,7 +162,7 @@ based on sleep-related biomarkers.
 
 ---
 
-## 📈 Future Work
+##  Future Work
 
 - Integration with SHHS and MESA Datasets
 - Bayesian Neural Networks
@@ -173,14 +172,14 @@ based on sleep-related biomarkers.
 
 ---
 
-## 👨‍💻 Authors
+##  Authors
 
 **Akhilesh Manubolu**  
 Researcher | AI & Healthcare Analytics
 
 ---
 
-## 📜 Citation
+##  Citation
 
 If you use this work in your research, please cite:
 
